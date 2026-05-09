@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mutter Management — Stijlvarianten</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: #0e0e0e;
+      color: #f0ede8;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    header { margin-bottom: 72px; }
+    .eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #666;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #f0ede8;
+      margin: 0 0 12px;
+      line-height: 1.1;
+    }
+    .subtitle {
+      font-size: 16px;
+      color: #888;
+      max-width: 52ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      background: #1c1c1c;
+      border: 1px solid #1c1c1c;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: #111;
+      text-decoration: none;
+      padding: 36px 32px 32px;
+      position: relative;
+      transition: background 180ms ease;
+      min-height: 240px;
+    }
+    .card:hover { background: #161616; }
+    .card:hover .card-arrow { opacity: 1; transform: translate(2px, -2px); }
+
+    .card-badge {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: #f0ede8;
+      margin: 0 0 8px;
+    }
+    .card-desc {
+      font-size: 14px;
+      color: #777;
+      line-height: 1.55;
+      flex: 1;
+      max-width: 34ch;
+    }
+
+    .card-footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid #1e1e1e;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      color: #555;
+      background: #1a1a1a;
+      border: 1px solid #222;
+      border-radius: 4px;
+      padding: 3px 8px;
+    }
+    .card-arrow {
+      color: #444;
+      font-size: 18px;
+      opacity: 0;
+      transition: opacity 180ms ease, transform 180ms ease;
+      flex-shrink: 0;
+    }
+
+    /* per-card accent colors */
+    .card-original .badge-dot { background: #3A85C7; }
+    .card-original .card-badge { color: #3A85C7; }
+
+    .card-atoms .badge-dot { background: #0000ee; }
+    .card-atoms .card-badge { color: #0000ee; }
+
+    .card-runner .badge-dot { background: #a86448; }
+    .card-runner .card-badge { color: #a86448; }
+
+    .card-amity .badge-dot { background: #6e6352; }
+    .card-amity .card-badge { color: #888; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid #1c1c1c;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 700px) {
+      .page { padding: 48px 20px 80px; }
+      h1 { font-size: 26px; }
+      .grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="eyebrow">Mutter Management B.V. — Stijlvarianten</div>
+      <h1>Vier visuele richtingen</h1>
+      <p class="subtitle">Hetzelfde verhaal, vier designtalen. Klik een variant om hem in volledig formaat te bekijken.</p>
+    </header>
+
+    <div class="grid">
+
+      <a class="card card-original" href="prototype/">
+        <div class="card-badge">
+          <span class="badge-dot"></span>
+          Origineel — Blauwdruk
+        </div>
+        <div class="card-title">Technisch dossier</div>
+        <p class="card-desc">Zilla Slab + Inter + IBM Plex Mono. Blauw-op-crème, maatlijnen, revisiestempel. Engineeringprecisie.</p>
+        <div class="card-footer">
+          <div class="card-tags">
+            <span class="tag">Zilla Slab</span>
+            <span class="tag">Inter</span>
+            <span class="tag">#1A2D4F</span>
+          </div>
+          <span class="card-arrow">↗</span>
+        </div>
+      </a>
+
+      <a class="card card-atoms" href="variants/atoms/">
+        <div class="card-badge">
+          <span class="badge-dot"></span>
+          Variant A — Atoms.co
+        </div>
+        <div class="card-title">Bauhaus / hyperlink-blauw</div>
+        <p class="card-desc">Switzer + Times New Roman. Zwart hero, crème paper, #0000ee CTAs. Pill-knoppen. Strak en grafisch.</p>
+        <div class="card-footer">
+          <div class="card-tags">
+            <span class="tag">Switzer</span>
+            <span class="tag">Times New Roman</span>
+            <span class="tag">#0000ee</span>
+          </div>
+          <span class="card-arrow">↗</span>
+        </div>
+      </a>
+
+      <a class="card card-runner" href="variants/runner/">
+        <div class="card-badge">
+          <span class="badge-dot"></span>
+          Variant B — Runner.now
+        </div>
+        <div class="card-title">Dark premium / AI-tool</div>
+        <p class="card-desc">Geist + Geist Mono. Near-black hero met dot grid, koper accent. Subtiele shadows, moderne sans-serif.</p>
+        <div class="card-footer">
+          <div class="card-tags">
+            <span class="tag">Geist</span>
+            <span class="tag">Geist Mono</span>
+            <span class="tag">#a86448</span>
+          </div>
+          <span class="card-arrow">↗</span>
+        </div>
+      </a>
+
+      <a class="card card-amity" href="variants/amity/">
+        <div class="card-badge">
+          <span class="badge-dot"></span>
+          Variant C — Amity.vc
+        </div>
+        <div class="card-title">Redactioneel / VC serif</div>
+        <p class="card-desc">Crimson Pro + JetBrains Mono. Warm crème, donker navy hero, dramatische shadows. Editoriale seriffont.</p>
+        <div class="card-footer">
+          <div class="card-tags">
+            <span class="tag">Crimson Pro</span>
+            <span class="tag">JetBrains Mono</span>
+            <span class="tag">#f6f3ed</span>
+          </div>
+          <span class="card-arrow">↗</span>
+        </div>
+      </a>
+
+    </div>
+
+    <footer>
+      <span>Mutter Management B.V. — Amsterdam</span>
+      <span>Stijlselectie 2026</span>
+    </footer>
+  </div>
+</body>
+</html>

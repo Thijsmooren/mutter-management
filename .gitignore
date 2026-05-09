@@ -1,0 +1,13 @@
+# Sensitive documents — niet mee in repo
+*.docx
+*.pdf
+*.zip
+*.doc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
